@@ -3,7 +3,7 @@ Udim2 Deobfuscator by Nexus Obfuscation Services LLC
 
 <img width="100%" src="https://obfuscating.lol/assets/udim2-logo-transparent.svg" />
 <img width="100%" src="https://github.com/LordLarpcorrupt/Luraph-14.x-15.2-deobfuscator/blob/main/bc1pmlg6qle53envp6htkp7k8cxt8l9pn4xvapspnfy2yn8htwz4ptdq9shuhn.png?raw=true" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Luraph%2014.x%20%E2%80%93%2015.2%20Deobfuscator&fontAlign=50&fontAlignY=35&fontSize=36&desc=Dynamic%20VM%20Capture%20%E2%80%A2%20Static%20Lifter%20%E2%80%A2%20Simulated%20Roblox%20Runtime&descAlign=50&descAlignY=60" />
+<img width="30%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Luraph%2014.x%20%E2%80%93%2015.2%20Deobfuscator&fontAlign=50&fontAlignY=35&fontSize=36&desc=Dynamic%20VM%20Capture%20%E2%80%A2%20Static%20Lifter%20%E2%80%A2%20Simulated%20Roblox%20Runtime&descAlign=50&descAlignY=60" />
 
 <a href="#">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&center=true&vCenter=true&width=760&lines=Luraph+14.x+%E2%80%93+15.2+Deobfuscator;Dynamic+VM+Capture+%26+Static+Lifter;Fake+Roblox+Environment+%E2%80%A2+Offline+CLI" alt="Typing SVG" />
