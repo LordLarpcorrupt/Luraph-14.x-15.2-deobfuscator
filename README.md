@@ -1,6 +1,8 @@
 <div align="center">
+Udim2 Deobfuscator by Nexus Obfuscation Services LLC
 
-
+<img width="100%" src="https://obfuscating.lol/assets/nexusservices-v1.png" />
+<img width="100%" src="https://obfuscating.lol/assets/udim2-logo-transparent.svg" />
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Luraph%2014.x%20%E2%80%93%2015.2%20Deobfuscator&fontAlign=50&fontAlignY=35&fontSize=36&desc=Dynamic%20VM%20Capture%20%E2%80%A2%20Static%20Lifter%20%E2%80%A2%20Simulated%20Roblox%20Runtime&descAlign=50&descAlignY=60" />
 
 <a href="#">
