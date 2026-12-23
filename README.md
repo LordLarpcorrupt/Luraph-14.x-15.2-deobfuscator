@@ -69,6 +69,22 @@ On low-memory machines, add `--low-memory --jobs 2`. Keep both `--narrow` flagsâ
 
 ## Usage
 
+### Window
+
+<img src="assets/screenshot.png" alt="the deobfuscator window" width="640" />
+
+```bash
+python gui.py
+```
+
+Pick a script with **load file...** (or `python gui.py script.lua`) and press **deobfuscate** (Ctrl+Enter).
+The output box has three tabs: `result` is the lifted source, `trace` is what the script did when it ran,
+`log` is the engine's own log. **save file...** writes the tab you are looking at.
+
+**settings** has the attempt count, the time limit, PyPy, and a **build luau** button that runs step 2 for you.
+It needs only Tkinter, which comes with Python on Windows and macOS (Debian and Ubuntu: `sudo apt install python3-tk`).
+Your settings are kept in `gui-settings.json` next to the script.
+
 ### CLI
 
 ```bash

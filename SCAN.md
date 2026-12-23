@@ -1,4 +1,4 @@
-# Scan report (2026-12-21)
+# Scan report (2026-12-23)
 
 ## Antivirus
 
@@ -6,7 +6,7 @@
 |---|---|
 | Scanner | Microsoft Defender Antivirus, custom scan of all files |
 | Engine | 1.1.26110.10 |
-| Signatures | 1.467.105.0 |
+| Signatures | 1.467.136.0 |
 | Result | **no threats found** |
 
 This is one scanner. No multi-engine service such as VirusTotal was used. You can scan your own
@@ -17,7 +17,8 @@ yourself (Luau, PyPy, Python, compilers).
 
 ## Contents
 
-- Text source only: Python, Luau, Markdown, one options file and the license.
+- Text source only: Python, Luau, Markdown, one options file and the license, plus three
+  small PNG images (the logo twice and a screenshot) for the window.
   No `.exe`, `.dll`, `.so`, `.pyc`, archives or other binaries.
 - A pattern search found no Discord webhooks or tokens, GitHub or API keys, private keys,
   e-mail addresses or public IP addresses.
@@ -26,6 +27,8 @@ yourself (Luau, PyPy, Python, compilers).
 
 - **Starts programs:** `bin/luau` and `bin/luau-ast` (which you build), Python or PyPy workers,
   optionally the `zstd` tool, and `git`, `cmake` and the compiler in `build_luau.py`.
+- **`gui.py`:** a Tkinter window around the same engine. It starts nothing the command line doesn't,
+  and its "build luau" button runs `build_luau.py`. It writes `gui-settings.json` next to itself.
 - **Writes files:** results and reports in the output folder, and temporary work folders.
 - **Network:**
   - `build_luau.py` clones `github.com/luau-lang/luau`.
